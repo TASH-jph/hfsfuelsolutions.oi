@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HFS Fuel Solutions - Fuel on Demand</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+        body { background: #f4f4f9; color: #333; }
+        header { background: #ff6600; color: white; padding: 20px 0; text-align: center; }
+        header h1 { margin-bottom: 5px; font-size: 2.5em; }
+        header p { font-size: 1.1em; }
+        nav { display: flex; justify-content: center; background: #333; }
+        nav a { color: white; padding: 15px 25px; text-decoration: none; font-weight: bold; }
+        nav a:hover { background: #ff6600; transition: 0.3s; }
+        section { padding: 60px 20px; text-align: center; }
+        .hero { background: url('https://images.unsplash.com/photo-1581092795362-1e4cfc85e5e4?fit=crop&w=1400&q=80') no-repeat center center/cover; color: white; height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .hero h2 { font-size: 3em; margin-bottom: 20px; text-shadow: 2px 2px 8px #000; }
+        .hero p { font-size: 1.5em; text-shadow: 1px 1px 5px #000; margin-bottom: 30px; }
+        .btn { background: #ff6600; color: white; padding: 15px 30px; font-size: 1.2em; text-decoration: none; border-radius: 5px; }
+        .btn:hover { background: #e65500; transition: 0.3s; }
+        .about, .services { background: white; margin: 20px auto; border-radius: 10px; max-width: 1000px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h2.section-title { margin-bottom: 30px; font-size: 2em; color: #ff6600; }
+        .services-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .service-card { background: #f9f9f9; padding: 30px; border-radius: 10px; width: 300px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-10px); }
+        footer { background: #333; color: white; padding: 20px 0; text-align: center; }
+        footer a { color: #ff6600; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HFS Fuel Solutions</h1>
+        <p>Fuel on Demand – Anytime, Anywhere</p>
+        <p>Call us: 0762359288</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Fast, Reliable Fuel Delivery</h2>
+        <p>We bring fuel to your doorstep, saving you time and effort.</p>
+        <a href="#services" class="btn">Our Services</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About Us</h2>
+        <p style="max-width: 800px; margin: auto; font-size: 1.2em; line-height: 1.6;">
+            HFS Fuel Solutions is your trusted partner for on-demand fuel delivery. Whether for your vehicle, fleet, or machinery, we ensure prompt and safe delivery right to your location. Our mission is to make fuel access hassle-free and reliable for all our customers.
+        </p>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <h3>Vehicle Fuel Delivery</h3>
+                <p>Fast fuel delivery to keep your cars, trucks, and motorcycles running without interruptions.</p>
+            </div>
+            <div class="service-card">
+                <h3>Fleet Refueling</h3>
+                <p>Custom solutions for businesses and logistics fleets, saving time and ensuring operational efficiency.</p>
+            </div>
+            <div class="service-card">
+                <h3>Emergency Fuel Supply</h3>
+                <p>Round-the-clock fuel supply for urgent needs – we're just a call away.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 HFS Fuel Solutions | Call us: <a href="tel:0762359288">0762359288</a></p>
+    </footer>
+
+</body>
+</html>
